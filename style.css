@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Sagoe UI', sans-serif;
+    background-color:#fff8f0;
+    color:#444;
+}
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:30px 20px;
+}
+
+.header-container{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+/* Input and button styling */
+
+.input-area{
+    display:flex;
+    justify-content: center;
+    gap:10px;
+    margin-bottom: 50px;
+}
+
+#task-input{
+    width:320px;
+    padding:12px;
+    border: 1px solid #c9b8ea;
+    border-radius:8px;
+}
+
+#add-btn{
+    padding:12px 20px;
+    background:#8b6fc9;
+    color:white;
+    border:none;
+    border-radius: 8px;
+    cursor:pointer;
+}
+
+#add-btn:hover{
+    background-color: #765ab5;
+}
+
+.board{
+    display:flex;
+    gap:40px;
+
+}
+
+.column:hover{
+    transform:scale(1.03);
+}
+
+.column{
+    flex:1;
+    padding:15px;
+    border-radius:12px;
+    min-height: 350px;
+    transition: transform 0.3s;   
+
+}
+
+.column:nth-of-type(1){
+    background:#e8defa;
+
+}
+
+.column:nth-of-type(2){
+    background:#ffe5d4;
+
+}
+
+.column:nth-of-type(3){
+    background:#d8f3e3;
+
+}
+
+.column h2{
+    text-align:center;
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+@media (max-width:760px){
+    .board{
+        flex-direction:column;
+        align-items: center;
+
+    }
+
+    .column {
+        flex: none;
+        width: 100%;
+        max-width: 450px;
+    }
+}
+.task {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
