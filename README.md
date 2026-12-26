@@ -6,8 +6,7 @@ A simple task board to organize work into **To Do**, **In Progress** and **Done*
 
 ## Live Demo
 
-https://Arpita-Gudsariya.github.io/kanban-board/
-
+https://arpita-gudsariya.github.io/kanban-board/
 ## Features
 
 - Add tasks with the button or the Enter key
